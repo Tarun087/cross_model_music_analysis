@@ -1,0 +1,29 @@
+# core
+numpy
+pandas
+tqdm
+scipy
+soundfile
+librosa
+faiss-cpu
+
+# embeddings & models
+torch
+transformers
+sentence-transformers
+
+# langchain
+langchain
+langchain-groq
+langchain-huggingface
+langchain-core
+langchain-community  # optional if you use OpenAI LLM; you can remove if not using
+
+# for audio file I/O & optional TTS
+torchaudio
+gTTS
+
+# evaluation & plotting
+scikit-learn
+matplotlib
+seaborn
